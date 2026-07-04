@@ -83,8 +83,13 @@ if errorlevel 1 (
 echo.
 echo ========================================
 echo   SUCCESS!
-echo   https://github.com/kang314-cmd/PeaceInside
+echo   Repo:  https://github.com/kang314-cmd/PeaceInside
+echo   Site:  https://kang314-cmd.github.io/PeaceInside/
 echo ========================================
+echo.
+echo GitHub Pages may take 1-3 minutes after first push.
+echo If the site does not load, open repo Settings - Pages
+echo and set Source to GitHub Actions.
 
 git remote remove origin >nul 2>&1
 git remote add origin https://github.com/kang314-cmd/PeaceInside.git

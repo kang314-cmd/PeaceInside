@@ -1,6 +1,10 @@
 # GitHub Personal Access Token (한 줄만 입력)
 # 예: ghp_xxxxxxxxxxxxxxxxxxxx
 #
+# 토큰 권한 (필수):
+#   Classic: repo 체크
+#   Fine-grained: Contents = Read and write, Workflows = Read and write
+#
 # 이 파일을 .github-token 으로 복사한 뒤 토큰을 붙여넣으세요.
 # .github-token 은 .gitignore에 등록되어 커밋되지 않습니다.
 
