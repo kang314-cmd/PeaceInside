@@ -18,6 +18,16 @@ HTML, CSS, JavaScript로 만든 친구 커뮤니티 사이트입니다.
 
 저장소: https://github.com/kang314-cmd/PeaceInside.git
 
+## 온라인 호스팅 (GitHub Pages)
+
+푸시가 완료되면 아래 주소에서 사이트에 접속할 수 있습니다.
+
+**https://kang314-cmd.github.io/PeaceInside/**
+
+처음 푸시 후 1~3분 정도 걸릴 수 있습니다. GitHub 저장소 → **Settings → Pages**에서 Source가 **GitHub Actions**로 설정되어 있는지 확인하세요.
+
+> 데이터는 브라우저 localStorage에 저장됩니다. 접속 기기·브라우저마다 별도로 유지됩니다.
+
 ## 주요 기능
 
 - 회원가입 / 로그인
