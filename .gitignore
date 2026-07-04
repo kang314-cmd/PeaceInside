@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+# 토큰·비밀 (절대 커밋 금지)
+.github-token
+.env
+.env.*
+
+# 로그
+push-log.txt
+
+# 에디터
+.vscode/
+.idea/
